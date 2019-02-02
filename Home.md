@@ -1,0 +1,1 @@
+[Snowflake’s Cloud Data Warehouse — What I Learned and Why I’m Rethinking the Data Warehouse](https://medium.com/hashmapinc/snowflakes-cloud-data-warehouse-what-i-learned-and-why-i-m-rethinking-the-data-warehouse-75a5daad271c)
